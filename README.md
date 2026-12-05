@@ -7,9 +7,9 @@ Este proyecto es una aplicación web para la gestión de empleados y departament
 - **Frontend**:
   - HTML5, CSS3, JavaScript
   - Fetch API para interactuar con el backend.
-  - Bootstrap (opcional) para el diseño de la interfaz.
+  - Bootstrap para el diseño de la interfaz.
 
-- **Backend** (asumido):
+- **Backend**:
   - Node.js con Express para gestionar las rutas.
   - Base de datos para almacenar empleados, departamentos y usuarios.
 
